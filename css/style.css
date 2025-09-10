@@ -1,0 +1,47 @@
+body{
+    background-color: #24353F;
+}
+#authSection{
+    width: 60%;
+    box-shadow: 0 0 40px black;
+}
+h1{
+    color: #17A2B8;
+}
+input{
+    border: white solid 1px;
+    outline: none;
+    color: white;
+}
+input:focus{
+border-color: #80BDFF;
+}
+button{
+    color:#17A2B8 ;
+    border: #17A2B8 solid 1px;
+    background-color: transparent;
+    transition: all 0.2s;
+}
+button:hover{
+    background-color: #17A2B8;
+    color: white;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    cursor: pointer;
+    text-decoration:underline;
+}
+#welcomeSection div{
+box-shadow: 0 5px 10px black;
+}
+#welcomeMsg{
+    transform: translateY(200px);
+    color:#17A2B8 ;
+    box-shadow: 0 0 20px black;
+}
+#logoutbtn{
+    color: gray;
+}
